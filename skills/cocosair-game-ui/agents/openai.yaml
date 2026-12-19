@@ -1,0 +1,3 @@
+display_name: "CocosAir Game UI"
+short_description: "HUD, menus, press feedback and small-viewport budgets on the Canvas UI layer"
+default_prompt: "$cocosair-game-ui Design this game's HUD and panels: layer split, press feedback, text fit and element budget for the target viewport."

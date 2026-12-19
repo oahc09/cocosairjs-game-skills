@@ -1,0 +1,3 @@
+display_name: "Cocosair Gameplay"
+short_description: "Core loop, deterministic logic layer, and game feel"
+default_prompt: "$cocosair-gameplay Design the core-loop contract and deterministic logic layer for this cocosairjs game, including test hooks."

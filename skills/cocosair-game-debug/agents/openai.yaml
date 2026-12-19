@@ -1,0 +1,3 @@
+display_name: "CocosAir Game Debug"
+short_description: "Symptom-first debugging and profiling for cocosairjs games"
+default_prompt: "$cocosair-game-debug Diagnose this symptom: run the cheapest discriminating check, route to the owning engine skill, and prove the root cause after the fix."

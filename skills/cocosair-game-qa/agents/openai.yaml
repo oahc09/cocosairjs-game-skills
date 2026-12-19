@@ -1,0 +1,3 @@
+display_name: "CocosAir Game QA"
+short_description: "Verification ladder, test hooks, bot playtest and screenshot evidence for games"
+default_prompt: "$cocosair-game-qa Verify this game build end to end: climb the ladder, run the deterministic bot, and report BLOCKED items honestly."

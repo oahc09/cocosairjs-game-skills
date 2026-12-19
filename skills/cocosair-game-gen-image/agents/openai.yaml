@@ -1,0 +1,3 @@
+display_name: "Cocosair Generated Image"
+short_description: "2D art briefs, size/alpha rules, SpriteFrame/atlas routing, Canvas fallbacks"
+default_prompt: "$cocosair-game-gen-image Plan this generated image by use class: brief, size and alpha rules, style anchor, intake checks, and the Canvas fallback."

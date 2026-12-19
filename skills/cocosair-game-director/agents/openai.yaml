@@ -1,0 +1,3 @@
+display_name: "Cocosair Game Director"
+short_description: "Scope, route, and evidence-check cocosairjs game work"
+default_prompt: "$cocosair-game-director Scope this game request, pick the phase and owning skill, and tell me what evidence will prove it done."

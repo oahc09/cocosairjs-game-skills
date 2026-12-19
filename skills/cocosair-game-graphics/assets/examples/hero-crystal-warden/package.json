@@ -1,0 +1,22 @@
+{
+  "name": "hero-crystal-warden-example",
+  "private": true,
+  "version": "0.3.8",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "typecheck:local": "tsc --noEmit -p tsconfig.local.json",
+    "capture": "node capture.mjs"
+  },
+  "optionalDependencies": {
+    "cocosair.js": "file:./cocosair.js-1.0.0.tgz"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}

@@ -1,0 +1,3 @@
+display_name: "CocosAir Game Graphics"
+short_description: "Visual scorecard, screenshot self-review loop, art budget and grading"
+default_prompt: "$cocosair-game-graphics Score this game's current frame on the six visual dimensions, fix only the largest gap, and re-shoot from the same setup to prove it."

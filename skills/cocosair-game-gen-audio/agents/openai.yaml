@@ -1,0 +1,3 @@
+display_name: "Cocosair Generated Audio"
+short_description: "SFX/music/voice briefs, loop and mix rules, AudioService routing, synth fallbacks"
+default_prompt: "$cocosair-game-gen-audio Plan this generated audio by use class: brief, loop and format rules, mix baseline, gesture-unlock routing, and the WebAudio fallback."

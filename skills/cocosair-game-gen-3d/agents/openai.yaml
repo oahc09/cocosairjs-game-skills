@@ -1,0 +1,3 @@
+display_name: "Cocosair Generated 3D"
+short_description: "GLB hero-model briefs, intake checks, calibration, and primitive fallbacks"
+default_prompt: "$cocosair-game-gen-3d Decide whether this object is worth generating, write the brief with budgets, and plan GLB intake, calibration, and the primitive fallback."

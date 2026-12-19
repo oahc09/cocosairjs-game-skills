@@ -1,0 +1,3 @@
+display_name: "CocosAir Game VFX"
+short_description: "Four-beat effect choreography, particles, shader effects and degradation"
+default_prompt: "$cocosair-game-vfx Choreograph this effect in gather, release, contact and embers beats, pick the carrier, and wire the degradation ladder before calling it done."
