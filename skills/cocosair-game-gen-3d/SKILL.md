@@ -21,7 +21,7 @@ not_for:
 layer: game-production
 metadata:
   author: "oahc09@gmail.com"
-  version: "0.3.11"
+  version: "0.3.12"
   last-updated: "2026-12-20"
   description_zh: "cocosairjs 生成式 3D 资产：判断 hero 物体是否值得生成、写 provider 无关 brief、GLB 入库检查、缩放朝向校准、manifest 与图元降级。"
 ---

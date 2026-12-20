@@ -52,7 +52,7 @@ Rules that keep the hierarchy honest:
   in size or spacing by a seeded 10-25%. Perfect repetition is the
   loudest procedural tell.
 - **One bevel fake per hero.** Sharp CG edges catch no light. Fake the
-  bevel: a slightly larger, darker under-shape, a torus/cylinder trim
+  bevel: a slightly larger, darker under-shape, a torus/cylinder trim (flat ground rings: a torus laid flat half-buries in its disc and reads as a banana crescent — use stacked flat annulus discs instead, coastal-TD pads)
   ring at the rim, or a lighter edge stripe in the texture. Pick one
   mechanism per material class and reuse it.
 - **Ground the form.** A base, skirt, contact disc or real shadow

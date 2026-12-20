@@ -22,7 +22,7 @@ not_for:
 layer: game-production
 metadata:
   author: "oahc09@gmail.com"
-  version: "0.3.11"
+  version: "0.3.12"
   last-updated: "2026-12-20"
   description_zh: "cocosairjs 游戏生产入口：按 scope 分档、阶段门推进、路由到 game 与引擎 skill，并以证据契约判定完成。用于开局、定档、续作与验收。"
 ---
