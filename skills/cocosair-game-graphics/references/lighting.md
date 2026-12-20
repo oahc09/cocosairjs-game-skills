@@ -283,3 +283,26 @@ set the defaults above:
 - Bloom threshold inside the diffuse range (whole frame glows).
 - HDR off without rescaling `skyIllum` (ambient blowout trap).
 - Scoring Light from a close-up; gameplay distance or it did not happen.
+
+## Value hierarchy before effects (absorbed 2026-12-20)
+
+Leverage order for a flat frame, each level worth more than everything
+below it: value/colour hierarchy -> light -> form -> ground/sky distance
+-> contact -> surface -> motion -> screen effects. Adding bloom,
+particles, or bright materials to a scene whose hierarchy is weak makes
+it busier, not better.
+
+- **Squint test, mechanised.** Downscale the frame and desaturate it.
+  The things the player must read (subject, danger, pickup) should hold
+  the strongest value contrast; background planes should be the weakest.
+  Put the greyscale squint frame in the evidence pack and score value
+  hierarchy as its own line before Light.
+- **Empty horizon reads unfinished.** A flat clear-colour band above the
+  playfield is a composition defect, not negative space. One painted
+  backdrop plane (gradient sky, light-source anchor, ridge/pine
+  silhouettes) costs one draw and replaces several silhouette meshes;
+  verify it actually renders (backface culling silently eats a rotated
+  plane — set cullMode NONE and pixel-diff the top band before/after).
+- **Contact before gloss.** Soft contact darkening under actors carries
+  most of the grounding effect; specular work before contact exists is
+  budget spent in the wrong order.

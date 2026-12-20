@@ -153,3 +153,13 @@ material and motion left as the floor. Lessons that generalise:
 - **Hiding the denominator** — reporting only the winner's score as if it
   were a single-candidate result. Candidate ceiling and single-draw baseline
   are different statistics; label which one you are quoting.
+
+### Close-out: replay, reverse camera, no hero screenshot (absorbed 2026-12-20)
+
+- Replay the same seeded encounter segment (30-60 s) after polish and
+  compare extracted frames; fix defects in severity order (occlusion of
+  the subject before waterfall sparkle).
+- One reverse-angle frame checks camera/light/weather claims that the
+  hero angle cannot falsify.
+- Invalid sign-off evidence, named in advance: build succeeded, timer
+  expired, one pretty still, lines of code, executor self-score.

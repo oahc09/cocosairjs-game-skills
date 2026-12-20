@@ -22,8 +22,8 @@ not_for:
 layer: game-production
 metadata:
   author: "oahc09@gmail.com"
-  version: "0.3.8"
-  last-updated: "2026-12-15"
+  version: "0.3.9"
+  last-updated: "2026-12-20"
   description_zh: "cocosairjs 游戏生产入口：按 scope 分档、阶段门推进、路由到 game 与引擎 skill，并以证据契约判定完成。用于开局、定档、续作与验收。"
 ---
 
@@ -69,6 +69,15 @@ Two lanes sit outside the phase order. **Asset generation** (`cocosair-game-gen-
 | Engine APIs (scene graph, tween, input, physics, materials…) | engine subsystem skills via the `cocosair` router |
 
 Locate engine skills in `node_modules/cocosair.js/skills/` for an installed package, or `skills/` in an engine checkout. If neither exists, say so plainly and work from the package `.d.ts` declarations — disclose the missing skills, never invent their contents. Full table: [routing](references/routing.md).
+
+## Selective loading by stage (absorbed 2026-12-20)
+
+Load only the skills the current stage needs; full-pack loading costs
+tokens and cross-talk. Composition round: graphics scorecard +
+scale-and-depth + evidence pack. Lighting round: graphics lighting +
+reference extraction. UI round: game-ui + crop review set. QA round:
+game-qa gates + evidence contract. VFX is its own lane after the static
+frame reads well, not folded into material/motion rounds.
 
 ## Evidence contract
 

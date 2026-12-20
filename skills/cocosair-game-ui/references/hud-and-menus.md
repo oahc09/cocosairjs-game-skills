@@ -66,3 +66,14 @@ Guidance earned from shipping a raising/management game: a highlighted path beat
 3. Every tappable element meets the minimum touch target and has press feedback.
 4. Input gate verified: taps outside the active panel/state do nothing, visibly nothing harmful.
 5. Screenshot taken at the real target viewport for review (see cocosair-game-qa).
+
+## Crop review set (absorbed 2026-12-20)
+
+Full-frame review cannot see icon edges, text contrast, or stroke
+hierarchy. Every UI polish round captures 2-4x crops of HUD corners,
+buttons, icons, and floating numbers alongside the full frame. The
+reviewer reports each defect with a confidence level and whether it is
+visible full-frame, crop-only, or both; fix in confidence order.
+Pixel-diff before/after crops first to prove the change exists in the
+frame, not only in code. A passing crop review never replaces the main
+agent looking at the exact frame.

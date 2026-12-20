@@ -186,3 +186,29 @@ candidate, hard-gate output attached, vetoes applied before ranking,
 reviewer scores before reading executor self-scores, lowest dimension is
 the headline, losers recorded with elimination reasons. Report the
 candidate ceiling and the single-candidate baseline separately.
+
+## Evidence pack and single-axis A/B gate (absorbed 2026-12-20)
+
+External review (see eval/results/2026-12-20-idea-research.md) found the
+pack's review loop strong on paired blind scoring but missing three
+mechanical pieces. Adopted, original wording:
+
+- **Fixed shot list.** Every polish round captures the same states at the
+  same seed/framing/resolution: wide, gameplay, and one off-axis shot for
+  scene rounds (UI hidden), title / HUD-full / result shots for UI rounds
+  (UI shown). Animated subjects add a 6-frame strip at ~150 ms intervals
+  from the gameplay shot. A round that changes the shot list cannot claim
+  a delta.
+- **Standard evidence pack.** Before scoring, assemble gallery (hero /
+  enemy / prop prototypes isolated on a neutral pedestal), title,
+  busy-play (peak-action frame: subject scale, depth planes, hostile
+  colour hierarchy, HUD under load), and a filmstrip across the session.
+  The reviewer scores the pack, not builder-chosen screenshots. UI judged
+  only on a calm frame is how a 3.5 hides.
+- **Single-axis A/B promotion gate.** After polishing the lowest axis,
+  show a fresh reviewer the previous and current same-shot frames
+  unlabelled and ask only which is better on that axis. Pass that before
+  spending a full rubric re-score; cap scored rounds (5 is a sane
+  default) and let the worst axis decide, including failing to finish.
+  Reviewer input is rubric + screenshots only — no code, builder notes,
+  or historical scores.

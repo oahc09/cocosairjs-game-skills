@@ -19,8 +19,8 @@ not_for:
 layer: game-production
 metadata:
   author: "oahc09@gmail.com"
-  version: "0.3.8"
-  last-updated: "2026-12-15"
+  version: "0.3.9"
+  last-updated: "2026-12-20"
   description_zh: "端到端验证 cocosairjs 游戏：从类型检查到确定性 bot 试玩的验证阶梯、测试钩子、截图证据与如实的 BLOCKED 标注。"
 ---
 

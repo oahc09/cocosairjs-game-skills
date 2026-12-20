@@ -26,8 +26,8 @@ not_for:
 layer: game-production
 metadata:
   author: "oahc09@gmail.com"
-  version: "0.3.8"
-  last-updated: "2026-12-15"
+  version: "0.3.9"
+  last-updated: "2026-12-20"
   description_zh: "cocosairjs 游戏视觉打磨：StyleRecipe 规格先行、建模形体层级、程序化表面纹理、阴影接地、六维评分卡与自校对闭环。用于画面平、塑料感、脏乱或未完成感强。"
 ---
 

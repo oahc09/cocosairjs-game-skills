@@ -20,8 +20,8 @@ not_for:
 layer: game-production
 metadata:
   author: "oahc09@gmail.com"
-  version: "0.3.8"
-  last-updated: "2026-12-15"
+  version: "0.3.9"
+  last-updated: "2026-12-20"
   description_zh: "cocosairjs 生成式音频资产：SFX/音乐/环境声/语音用途划分、格式与无缝循环规范、音量分层、AudioService 集成路由、manifest 与 WebAudio 合成降级。"
 ---
 
