@@ -82,6 +82,12 @@ Rules:
 - Screenshots from an older build are not evidence for this build.
 - A BLOCKED browser does not block rungs 1-2 or logic-layer tests;
   run everything that can run and label the rest.
+- SwiftShader boot + stepped simulation is slow: a smoke test that boots
+  the engine and steps thousands of fixed steps needs an explicit
+  per-test timeout (e.g. `test.setTimeout(240_000)`); the 60s default
+  expires mid-assertion and masquerades as a hooks/keyboard failure.
+  Diagnose by driving the same steps interactively before touching game
+  code (fresh coastal-TD run).
 - Record the winning step and binary path in the evidence manifest
   (`browser: { source: "cache|system|override|package", path: "..." }`)
   so a later run can reproduce the setup instead of rediscovering it.

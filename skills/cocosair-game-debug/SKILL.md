@@ -19,7 +19,7 @@ not_for:
 layer: game-production
 metadata:
   author: "oahc09@gmail.com"
-  version: "0.3.10"
+  version: "0.3.11"
   last-updated: "2026-12-20"
   description_zh: "按症状调试 cocosairjs 游戏：黑屏、点击偏移、UI 不可见、NaN、帧率低、内存涨；先做最便宜的判别实验，再路由引擎 skill，修后证明根因。"
 ---

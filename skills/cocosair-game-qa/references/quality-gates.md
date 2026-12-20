@@ -58,6 +58,11 @@ Two methods, both reported:
    inside a safe margin (default **8px**). This is authoritative for UI:
    declare every HUD panel/button rect in the snapshot and the gate is
    arithmetic, not image guessing. The scaffold implements this contract.
+   **Completeness is part of the contract:** every visible text run
+   (hints, toasts, banners, floaters' home positions) needs a rect too.
+   Fresh coastal-TD run: the bottom hint line was clipped at the right
+   edge ("R resta…") while the gate passed, because the hint had no
+   declared rect and the pixel method cannot see borderless text.
 2. **Pixel fallback:** a long vertical run (≥12px) of horizontal gradient
    inside the outer 10px columns, within a HUD band (top 32% / bottom
    18%) — the vertical border of a panel/button sitting inside the safe

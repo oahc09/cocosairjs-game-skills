@@ -202,6 +202,9 @@ Define at least two before building:
 | Background depth | Three planes separable by value/saturation; flat-region and dominant-colour caps pass; fog/value ladder recorded | Fog off or background values restored to midground; horizon should flatten and subject separation drop |
 | Foreground framing | Foreground 5-12%, central play corridor clear, no HUD/subject clipping | Foreground hidden; frame should lose near-depth/edge framing without changing gameplay read |
 | Grounding | Contact shadow/fake visible under every actor class | Shadows/contact off; actors should float |
+| Route / playfield read | Gameplay-critical route (TD path, track, lanes) traceable end-to-end in the gallery frame at 50% size, by value/hue separation from the ground it crosses — a recipe-promised ribbon that renders invisible (coplanar, same value, or covered) fails composition however good the numbers are | Route material set to ground value; the read must collapse, proving separation was load-bearing |
+| Light-volume boundary | No straight value step crossing the ground/playfield from a `RangedDirectionalLight` box edge; audit the gallery frame for diagonal splits before scoring Light (fresh coastal-TD: box edge printed as a triangular split across the grass and read as a rendering bug) | Enlarge/raise the box so the edge leaves the frame; the split must vanish |
+| Backdrop identity | The named setting is identifiable from the backdrop alone (coast = sea + horizon + sky gradient occupying real frame area, not slivers at the slab corners; dusk = ground value agrees with sky, not noon-bright grass under a purple clear colour) | Backdrop replaced by flat clear colour; if the frame barely changes, the backdrop was never built |
 
 Record measured pixel heights in the review, not adjectives. "Hero
 bigger" is not evidence; "player 86 px / 800 = 10.8% frame height,

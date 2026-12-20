@@ -51,7 +51,9 @@ Contracts that bite:
   `builtin-standard`: `mainColor`, `mainTexture` (alias `albedoMap`),
   `tilingOffset`, `roughness` (default 0.8), `metallic` (0.6),
   `specularIntensity` (0.5), `occlusion` (1), `emissive`,
-  `emissiveScale`, `normalMap` + `normalStrength` (`USE_NORMAL_MAP`),
+  `emissiveScale` (**`Vec3`, not scalar/`Vec4`** — wrong type throws
+  `AIR_E_MATERIAL_TYPE` at first material write and kills boot before
+  test hooks register; seen twice in fresh runs), `normalMap` + `normalStrength` (`USE_NORMAL_MAP`),
   `pbrMap`, `occlusionMap`, `emissiveMap` — each map behind its own
   `USE_*_MAP` define. Full table: `cocosair-materials-effects`.
 - `Color` channels are 0-255 bytes converted at write; `Vec4` is

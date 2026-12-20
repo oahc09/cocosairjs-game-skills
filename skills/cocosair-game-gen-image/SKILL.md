@@ -21,7 +21,7 @@ not_for:
 layer: game-production
 metadata:
   author: "oahc09@gmail.com"
-  version: "0.3.10"
+  version: "0.3.11"
   last-updated: "2026-12-20"
   description_zh: "cocosairjs 生成式图片资产：用途划分、尺寸与透明通道规范、风格一致性、SpriteFrame/atlas 集成路由、manifest 与 Canvas 程序化降级。"
 ---
