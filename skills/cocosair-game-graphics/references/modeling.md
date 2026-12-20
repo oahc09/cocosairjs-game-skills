@@ -228,3 +228,17 @@ ground.receiveShadow = MeshRenderer.ShadowReceivingMode.ON;
 - Bypass: shadows off (grounding collapses?), detail layer hidden
   (read survives?), texture off (form still names its role?). A layer
   whose bypass changes nothing is cut and its budget reclaimed.
+
+## Island / board silhouette (measured 2026-12-20, coastal TD)
+
+A rectangular board reads as a cake tray no matter how good the top
+texture is. Measured fix: superellipse outline + seeded coast noise
+(headland, point, two bays) extruded as three meshes — grass top,
+beach ring, cliff skirt — with the foam line on the OUTER edge of the
+beach ring (v-flip puts it inland on first try; check the frame, not
+the UV math). Far islets: seeded multi-peak ridge mesh with ridge-line
+wander and flat shading replaces cones/pyramids; two value tones plus
+a gradient-alpha fog band give depth (a hard-edged fog plane reads as
+a rectangle artifact). Actor scale is part of form: towers x1.3 and
+enemies +30% moved readability more than any texture round; check
+plinth-vs-pad footprint after scaling.

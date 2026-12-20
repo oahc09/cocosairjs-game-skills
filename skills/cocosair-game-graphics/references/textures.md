@@ -228,3 +228,14 @@ Measured fixes that kept draw budget:
 - **Ground medallion/ring:** a hard glowing ellipse reads as a sticker.
   Broken arcs + rune ticks + wear erasure + inner gradient integrate it
   into the floor material instead of floating above it.
+
+### Whole-surface non-tiled ground (measured 2026-12-20, coastal TD)
+
+When the play surface is one bounded island/board, skip tiling
+entirely: paint ONE non-tiled texture for the whole surface — large
+soft value patches, wind-direction streaks, worn band along the route,
+edge darkening. Tiled noise grass reads as TV static at gameplay
+distance; the single-texture version removed the noise read at zero
+extra draws. Streak contrast must survive the gameplay-distance frame,
+not the texture preview — verify in-frame and raise contrast once if
+it vanishes.

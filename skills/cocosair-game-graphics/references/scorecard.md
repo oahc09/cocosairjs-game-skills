@@ -230,3 +230,12 @@ mechanical pieces. Adopted, original wording:
   counter-lag), feedback (delayed echo, staggered burst, decaying
   shake). One layer per round; qualitative subject gains may not move
   whole-frame diff at all — record that instead of inflating.
+- Feedback must be sized for the strip, not the live game (measured
+  2026-12-20, coastal TD): a motion round of small idle sway bought
+  zero reviewer points; the round that moved Motion 3.0 -> 3.5 used
+  event-scale feedback readable in single frames — hit ring + flash,
+  kill ring r~3 world units / 1.3s + burst + 34px gold floater,
+  leak red vignette + shake, build landing ring + squash. Check the
+  feedback sequence frames one by one: if an event cannot be named
+  from one frame, it is too small. Cap flash spheres — oversized
+  muzzle/kill flashes read as solid balls, the opposite failure.
