@@ -21,7 +21,7 @@ not_for:
 layer: game-production
 metadata:
   author: "oahc09@gmail.com"
-  version: "0.3.9"
+  version: "0.3.10"
   last-updated: "2026-12-20"
   description_zh: "cocosairjs 游戏特效：蓄势-释放-命中-余烬分拍编排、粒子与拖尾选型、自定义 shader 特效、确定性时间线与性能降级。用于打击、技能、拾取与氛围特效。"
 ---

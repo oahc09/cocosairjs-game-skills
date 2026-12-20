@@ -19,7 +19,7 @@ not_for:
 layer: game-production
 metadata:
   author: "oahc09@gmail.com"
-  version: "0.3.9"
+  version: "0.3.10"
   last-updated: "2026-12-20"
   description_zh: "在 Canvas UI 层构建游戏 HUD、菜单与面板：按下反馈、文本适配、小视口元素预算与 UI 状态机。用于按钮无响应、界面拥挤或 UI 不可见。"
 ---

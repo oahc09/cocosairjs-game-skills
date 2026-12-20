@@ -207,3 +207,22 @@ same-camera before/after plus gates. Shared textures tinted per class
 are preferred over one new texture per prop. If the after frame only
 looks noisier at gameplay distance, roll back or reduce contrast:
 material detail that cannot be named in a crop has not raised the floor.
+
+### Tiling-break and canopy vocabulary (measured 2026-12-20)
+
+Checkerboard floors and cone trees are the two fastest "generic" reads.
+Measured fixes that kept draw budget:
+
+- **Floor:** irregular slab grid (unequal splits, per-slab tone with no
+  checker parity, wavy seams, local bevels, larger slabs via lower
+  tiling) plus ONE non-tiled wear overlay (large-scale mottling, worn
+  path, edge falloff). The overlay breaks repetition at a scale the
+  tile cannot; two tiled layers still read as a pattern.
+- **Trees:** one layered branch-disc canopy mesh (5 drooping skirts,
+  per-segment radius modulation, flat shading, per-tree asymmetry /
+  lean / tone) replaces stacked cones and can *save* draws (measured
+  -13). Needle texture painted in matching horizontal bands (dark skirt
+  base, fan needles, frost tips) so texture and geometry agree.
+- **Ground medallion/ring:** a hard glowing ellipse reads as a sticker.
+  Broken arcs + rune ticks + wear erasure + inner gradient integrate it
+  into the floor material instead of floating above it.

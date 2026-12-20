@@ -212,3 +212,21 @@ mechanical pieces. Adopted, original wording:
   default) and let the worst axis decide, including failing to finish.
   Reviewer input is rubric + screenshots only — no code, builder notes,
   or historical scores.
+
+## Motion evidence honesty (measured 2026-12-20)
+
+- Whole-frame adjacent-frame pixel diff is a phase-sensitive proxy: a
+  cleaner after-filmstrip measured 2.28% vs before 2.33% while motion
+  genuinely improved. Frame diff may corroborate (feedback sequences:
+  collect 1.38/2.11/1.62% mid-peak = echo ring; hit 6.71/4.67/2.79%
+  monotonic decay = shake envelope) but never proves a motion gain
+  alone. Motion evidence = filmstrip + feedback sequence + timing
+  parameters, scored by a reviewer who sees the strips.
+- Filmstrips must be captured from a fresh page: under a frozen view,
+  bot-residue floaters/vignette do not decay and contaminate every
+  frame (one contaminated strip was discarded this round).
+- Three-layer timing order: environment (drift/breath/phase offsets),
+  subject (turn lag, spring-damped lean with slight overshoot, cloth
+  counter-lag), feedback (delayed echo, staggered burst, decaying
+  shake). One layer per round; qualitative subject gains may not move
+  whole-frame diff at all — record that instead of inflating.

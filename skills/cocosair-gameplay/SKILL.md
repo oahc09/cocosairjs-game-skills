@@ -20,7 +20,7 @@ not_for:
 layer: game-production
 metadata:
   author: "oahc09@gmail.com"
-  version: "0.3.9"
+  version: "0.3.10"
   last-updated: "2026-12-20"
   description_zh: "cocosairjs 玩法层：核心循环契约、纯逻辑与节点同步分层、固定步长与种子 RNG、状态机、game feel、物理选型与确定性测试钩子。"
 ---

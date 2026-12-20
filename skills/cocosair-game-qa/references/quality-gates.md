@@ -89,6 +89,12 @@ not adopted it yet.
   `--budget-draw <n>` or config `budget.drawCount`. No budget configured
   is a SKIP, printed as such — set one. Budget set but value unmeasured
   is a FAIL: unmeasured is not within budget.
+- **Measure at peak, not at rest (measured 2026-12-20).** Burst states
+  (collect/hit feedback alive) can exceed budget while the settled
+  frame passes: a settled 183 hid a collect-peak 192 > 190 for a full
+  release. Capture drawCount in the busiest feedback state and in menu
+  (overlay adds nodes); the budget verdict is the maximum across
+  states, not the gameplay still.
 
 ## Calibration (2026-12-13, 1280×800 frames)
 
